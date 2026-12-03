@@ -2,7 +2,8 @@
 
 ### DATE: 03.12.26                                                                         
 ### REGISTER NUMBER : 212225040013
-### Aim: To write the prompts for these following prompt types and evaluate that using any one method 1. Straightforward Prompts, 2. Tabular Format Prompting 3.Preceding Question Prompting and 4. Missing Word Prompting
+### Aim: 
+To write the prompts for these following prompt types and evaluate that using any one method 1. Straightforward Prompts, 2. Tabular Format Prompting 3.Preceding Question Prompting and 4. Missing Word Prompting
 
 ### Explanation - Any one use case from Unit 5 and generate the report for that with the unit 2 Prompt type
 Procedure:
@@ -98,10 +99,4 @@ The four prompting techniques were applied successfully to the use case of AI-Po
 Thus, the four types of prompts – Straightforward Prompting, Tabular Format Prompting, Preceding Question Prompting, and Missing Word Prompting – were executed successfully, and the report was generated using the selected AI-powered customer support chatbot use case.
 Missing Word Prompting helps customers understand important customer support terms and improves their knowledge through sentence completion.
 
-
-
-
-
-
-# Result: Thus the Prompts were exected succcessfully.
 
